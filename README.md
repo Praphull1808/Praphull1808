@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Praphull Prakash
 
-<!--
-**Praphull1808/Praphull1808** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Frontend Web Developer
 
-Here are some ideas to get you started:
+I build modern, responsive, and user-friendly websites using:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* HTML
+* CSS
+* JavaScript
+* Python
+* Firebase
+
+### 🚀 Current Projects
+
+* Restaurant Websites
+* Personal Portfolio Websites
+* Firebase Hosting Projects
+
+### 📫 Connect With Me
+
+* LinkedIn: https://www.linkedin.com/in/praphull-prakash-168774312/
+* GitHub: https://github.com/Praphull1808
+
+### ⚡ Skills
+
+Frontend Development • Responsive Design • UI Design • Firebase
